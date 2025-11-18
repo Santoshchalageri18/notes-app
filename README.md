@@ -105,4 +105,4 @@ Follow conventional commits:
 
 ## License
 
-This project is developed as an assignment submission.
+This project is developed as an test submission.
